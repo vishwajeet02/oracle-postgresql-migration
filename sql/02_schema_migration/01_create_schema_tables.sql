@@ -71,3 +71,8 @@ FROM information_schema.columns
 WHERE table_schema = 'hr_comp'
   AND table_name = 'employees'
 ORDER BY ordinal_position;
+
+
+SELECT * FROM hr_comp.employees;
+
+SELECT * FROM hr_comp.comp_audit;
