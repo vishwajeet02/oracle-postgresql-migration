@@ -8,9 +8,7 @@
 CREATE ROLE hr_comp_app_role NOLOGIN;
 
 -- 2. Create a service login role
-CREATE ROLE hr_comp_svc
-LOGIN
-PASSWORD 'ChangeMe_LabPass_2026!';
+CREATE ROLE hr_comp_svc LOGIN PASSWORD 'ChangeMe_LabPass_2026!';
 
 -- 3. Allow access to the hr_comp schema
 GRANT USAGE ON SCHEMA hr_comp

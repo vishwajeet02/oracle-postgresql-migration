@@ -54,3 +54,4 @@ SELECT hr_comp.get_total_comp(NULL, 15);
 SELECT hr_comp.get_total_comp(85000.50, 12.5);
 
 -- Expected: 95625.56
+
