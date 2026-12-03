@@ -1,4 +1,4 @@
-\# Oracle to PostgreSQL Migration Capstone
+# Oracle to PostgreSQL Migration Capstone
 
 
 
